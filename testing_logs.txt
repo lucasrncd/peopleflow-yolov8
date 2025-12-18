@@ -1,0 +1,13 @@
+PS C:\Users\Auralytical\Downloads\DA PROJECT> python validate_yolo.py
+Running YOLOv8 validation on TEST set...
+Ultralytics 8.3.221  Python-3.10.11 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce GTX 1050 Ti, 4096MiB)
+Model summary (fused): 72 layers, 11,125,971 parameters, 0 gradients, 28.4 GFLOPs
+val: Fast image access  (ping: 0.10.0 ms, read: 296.8165.8 MB/s, size: 35.0 KB)
+val: Scanning C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\test\labels.cache... 93 images, 1 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 93/93  0.0s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 1.3it/s 4.6s
+                   all         93        591      0.953      0.928      0.969      0.638
+Speed: 2.2ms preprocess, 20.1ms inference, 0.0ms loss, 1.1ms postprocess per image
+Results saved to C:\Users\Auralytical\Downloads\DA PROJECT\runs\detect\val5
+ Learn more at https://docs.ultralytics.com/modes/val
+Validation complete!
+PS C:\Users\Auralytical\Downloads\DA PROJECT>

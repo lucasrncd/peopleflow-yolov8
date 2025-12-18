@@ -1,0 +1,15 @@
+path: C:/Users/Auralytical/Downloads/DA PROJECT/COUNTER.V6I.YOLOV8
+
+train: C:/Users/Auralytical/Downloads/DA PROJECT/COUNTER.V6I.YOLOV8/train/images
+val: C:/Users/Auralytical/Downloads/DA PROJECT/COUNTER.V6I.YOLOV8/train/images
+
+nc: 1
+names: ['person']
+
+roboflow:
+  workspace: people-count-eerih
+  project: counter-xymys
+  version: 6
+  license: MIT
+  url: https://universe.roboflow.com/people-count-eerih/counter-xymys/dataset/6
+

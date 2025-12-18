@@ -1,0 +1,7 @@
+names:
+- person
+nc: 1
+path: C:/Users/Auralytical/Downloads/DA PROJECT/combined_yolov8
+test: test/images
+train: train/images
+val: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\test\images

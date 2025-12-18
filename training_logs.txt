@@ -1,0 +1,138 @@
+﻿PS C:\Users\Auralytical\Downloads\DA PROJECT> cd combined_yolov8
+PS C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8> python train.py --data "C:/Users/Auralytical/Downloads/DA PROJECT/combined_yolov8/data.yaml" --model yolov8s.pt --epochs 10 --imgsz 640 --batch 16 --project "C:/Users/Auralytical/Downloads/DA PROJECT/combined_yolov8/runs/train" --name people-counter3 --device 0
+New https://pypi.org/project/ultralytics/8.3.230 available  Update with 'pip install -U ultralytics'
+Ultralytics 8.3.221  Python-3.10.11 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce GTX 1050 Ti, 4096MiB)
+engine\trainer: agnostic_nms=False, amp=True, augment=False, auto_augment=randaugment, batch=16, bgr=0.0, box=7.5, cache=False, cfg=None, classes=None, close_mosaic=10, cls=0.5, compile=False, conf=None, copy_paste=0.0, copy_pas
+te_mode=flip, cos_lr=True, cutmix=0.0, data=C:/Users/Auralytical/Downloads/DA PROJECT/combined_yolov8/data.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=10, e
+rasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=0, half=False, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, int8=False, iou=0.7, keras=False, kobj=1.0, line_width=None, lr0=0.01, lrf
+=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=yolov8s.pt, momentum=0.937, mosaic=0.8, multi_scale=False, name=people-counter32, nbs=64, nms=False, opset=None, optimize=False, optimizer=auto, overlap_mask=True, p
+atience=100, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=C:/Users/Auralytical/Downloads/DA PROJECT/combined_yolov8/runs/train, rect=False, resume=False, retina_masks=False, save=True, save_con
+f=False, save_crop=False, save_dir=C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\runs\train\people-counter32, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=Fal
+se, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, time=None, tracker=botsort.yaml, translate=0.1, val=True, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=8, workspace=None
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]
+  2                  -1  1     29056  ultralytics.nn.modules.block.C2f             [64, 64, 1, True]
+  3                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]
+  4                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]
+  5                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]
+  6                  -1  2    788480  ultralytics.nn.modules.block.C2f             [256, 256, 2, True]
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]
+  8                  -1  1   1838080  ultralytics.nn.modules.block.C2f             [512, 512, 1, True]
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5]
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 12                  -1  1    591360  ultralytics.nn.modules.block.C2f             [768, 256, 1]
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 15                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]
+ 16                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 18                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]
+ 19                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 21                  -1  1   1969152  ultralytics.nn.modules.block.C2f             [768, 512, 1]
+ 22        [15, 18, 21]  1   2116435  ultralytics.nn.modules.head.Detect           [1, [128, 256, 512]]
+Model summary: 129 layers, 11,135,987 parameters, 11,135,971 gradients, 28.6 GFLOPs
+
+Transferred 349/355 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+AMP: running Automatic Mixed Precision (AMP) checks...
+AMP: checks passed
+train: Fast image access  (ping: 0.20.3 ms, read: 25.812.9 MB/s, size: 32.7 KB)
+train: Scanning C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\labels... 1869 images, 9 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1869/1869 1.1Kit/s 1.7s
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000080_jpg.rf.6cdbd50d8977b43bcbdb6705ed040274.jpg: 11 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000080_jpg.rf.857f642f70ba98e8626d496d934ac606.jpg: 11 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000082_jpg.rf.31cc0ff19f74c1c1a383eafef7353bf4.jpg: 9 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000082_jpg.rf.9b252c4b10a0e4c185429c06196993a6.jpg: 9 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000090_jpg.rf.ab31caf54dc87985ffc3c96611cd5040.jpg: 8 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000106_jpg.rf.1e6c1a1f2d3d3ee8b6334bac3098698e.jpg: 4 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000106_jpg.rf.f012db19f635b51a70543a67be5d99db.jpg: 4 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000127_jpg.rf.52d397ec801951ac6980dd02f987674a.jpg: 2 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000127_jpg.rf.6e824639b2c21dfefd0002d94b9e4388.jpg: 2 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000135_jpg.rf.aedce4f4c63d9d7280ef6718920e1b17.jpg: 2 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_3_trimmed_00000135_jpg.rf.ccb202ea716b8fc3102f23dbc3c35ff9.jpg: 2 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_5_trimmed_00000081_jpg.rf.2c99f47557dd66f7c694eddcea6bcab4.jpg: 12 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_5_trimmed_00000081_jpg.rf.e38855d06ad89a56129cfba44bc8aca8.jpg: 12 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_5_trimmed_00000084_jpg.rf.039b5d8df22b757508d0fa8dab804bc8.jpg: 9 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_5_trimmed_00000103_jpg.rf.31c20ad7af2095d9bd01e5dfdd2c96e2.jpg: 9 duplicate labels removed
+train: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\images\cam_5_trimmed_00000103_jpg.rf.e7d1aed6508f14446b0647494d4ac9da.jpg: 9 duplicate labels removed
+train: New cache created: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\train\labels.cache
+val: Fast image access  (ping: 0.10.0 ms, read: 27.212.1 MB/s, size: 36.7 KB)
+val: Scanning C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\valid\labels.cache... 280 images, 1 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 280/280  0.0s
+val: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\valid\images\cam_3_trimmed_00000090_jpg.rf.ab31caf54dc87985ffc3c96611cd5040.jpg: 8 duplicate labels removed
+val: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\valid\images\cam_3_trimmed_00000106_jpg.rf.1e6c1a1f2d3d3ee8b6334bac3098698e.jpg: 4 duplicate labels removed
+val: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\valid\images\cam_3_trimmed_00000127_jpg.rf.52d397ec801951ac6980dd02f987674a.jpg: 2 duplicate labels removed
+val: C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\valid\images\cam_5_trimmed_00000103_jpg.rf.31c20ad7af2095d9bd01e5dfdd2c96e2.jpg: 9 duplicate labels removed
+Plotting labels to C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\runs\train\people-counter32\labels.jpg...
+optimizer: 'optimizer=auto' found, ignoring 'lr0=0.01' and 'momentum=0.937' and determining best 'optimizer', 'lr0' and 'momentum' automatically...
+optimizer: AdamW(lr=0.002, momentum=0.9) with parameter groups 57 weight(decay=0.0), 64 weight(decay=0.0005), 63 bias(decay=0.0)
+Image sizes 640 train, 640 val
+Using 6 dataloader workers
+Logging results to C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\runs\train\people-counter32
+Starting training for 10 epochs...
+Closing dataloader mosaic
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       1/10      4.24G      1.588      1.428      1.422         59        640: 100% ━━━━━━━━━━━━ 117/117 0.3it/s 6:26
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.3it/s 6.7s
+                   all        280       1591      0.777      0.697      0.772      0.385
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       2/10      4.24G       1.65      1.224      1.481         50        640: 100% ━━━━━━━━━━━━ 117/117 0.2it/s 8:25
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.1it/s 7.9s
+                   all        280       1591      0.469      0.589      0.473      0.219
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       3/10      4.27G      1.651      1.133      1.471         69        640: 100% ━━━━━━━━━━━━ 117/117 0.2it/s 8:47
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 0.9it/s 10.1s
+                   all        280       1591      0.738      0.637      0.706       0.32
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       4/10      4.26G      1.599      1.055      1.428         97        640: 100% ━━━━━━━━━━━━ 117/117 0.5it/s 4:03
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.4it/s 6.5s
+                   all        280       1591      0.824      0.824      0.862      0.477
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       5/10      4.25G      1.517     0.9436      1.398         84        640: 100% ━━━━━━━━━━━━ 117/117 0.5it/s 3:50
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.4it/s 6.5s
+                   all        280       1591      0.866      0.865      0.915      0.527
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       6/10      4.29G      1.438     0.8427       1.34         58        640: 100% ━━━━━━━━━━━━ 117/117 0.4it/s 5:27
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.4it/s 6.5s
+                   all        280       1591      0.889      0.871      0.934      0.561
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       7/10      4.27G      1.377     0.7711      1.292         98        640: 100% ━━━━━━━━━━━━ 117/117 0.2it/s 8:59
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.0it/s 9.4s
+                   all        280       1591      0.915      0.932      0.963      0.614
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       8/10      4.27G      1.297     0.6937      1.253         57        640: 100% ━━━━━━━━━━━━ 117/117 0.5it/s 4:13
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.4it/s 6.5s
+                   all        280       1591      0.916       0.95       0.97      0.649
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       9/10      4.24G      1.249     0.6457      1.224         79        640: 100% ━━━━━━━━━━━━ 117/117 0.5it/s 4:16
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.4it/s 6.5s
+                   all        280       1591      0.941      0.943       0.98      0.676
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+      10/10      4.17G      1.198     0.6059      1.193         25        640: 100% ━━━━━━━━━━━━ 117/117 0.4it/s 4:36
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.4it/s 6.5s
+                   all        280       1591      0.953      0.942      0.978      0.681
+
+10 epochs completed in 1.013 hours.
+Optimizer stripped from C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\runs\train\people-counter32\weights\last.pt, 22.5MB
+Optimizer stripped from C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\runs\train\people-counter32\weights\best.pt, 22.5MB
+
+Validating C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\runs\train\people-counter32\weights\best.pt...
+Ultralytics 8.3.221  Python-3.10.11 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce GTX 1050 Ti, 4096MiB)
+Model summary (fused): 72 layers, 11,125,971 parameters, 0 gradients, 28.4 GFLOPs
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 9/9 1.3it/s 6.8s
+                   all        280       1591      0.952      0.942      0.978      0.681
+Speed: 0.4ms preprocess, 18.0ms inference, 0.0ms loss, 1.6ms postprocess per image
+Results saved to C:\Users\Auralytical\Downloads\DA PROJECT\combined_yolov8\runs\train\people-counter32
