@@ -1,12 +1,15 @@
 # 🚶 PeopleFlow: YOLOv8-Based Smart Vision Entry & Exit Detection System
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python_3.10-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+[![Research Paper](https://img.shields.io/badge/Research_Paper-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/11mPU8WNEtQtlRz989vHh3-Ji_C12Qa4C/view?usp=sharing)
 
-An automated computer vision and foot-traffic analytics system built with **Python, YOLOv8, ByteTrack, OpenCV, and NumPy** that detects, tracks, and classifies human entry and exit events in real time while filtering out false counts caused by doorway loitering.
+An automated computer vision and foot-traffic analytics system built with **Python 3.10, YOLOv8, ByteTrack, OpenCV, and NumPy** that detects, tracks, and classifies human entry and exit events in real time while filtering out false counts caused by doorway loitering.
+
+📄 **[Read the Full Research Paper](https://drive.google.com/file/d/11mPU8WNEtQtlRz989vHh3-Ji_C12Qa4C/view?usp=sharing)**
 
 ---
 
@@ -39,10 +42,16 @@ Evaluated on a custom **2,242-image annotated dataset** curated via Roboflow acr
 
 ## 🛠️ Tech Stack
 
-- **Core Language:** Python 3
+- **Core Language:** Python 3.10
 - **Deep Learning & Detection:** YOLOv8 (Ultralytics), PyTorch
 - **Multi-Object Tracking:** ByteTrack
 - **Computer Vision & Vector Math:** OpenCV, NumPy
 - **Dataset Curation:** Roboflow
+
+---
+
+## 📚 Documentation
+
+- **Full Research Paper:** [PeopleFlow: YOLOv8-Based Smart Vision Entry & Exit Detection System (PDF)](https://drive.google.com/file/d/11mPU8WNEtQtlRz989vHh3-Ji_C12Qa4C/view?usp=sharing)
 
 ---
