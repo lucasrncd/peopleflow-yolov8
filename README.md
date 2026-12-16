@@ -46,18 +46,6 @@ Evaluated on a custom **2,242-image annotated dataset** curated via Roboflow acr
 - **Dataset Curation:** Roboflow
 
 ---
-
-## 📂 Project Structure
-
-```text
-peopleflow-vision-system/
-├── data/
-│   └── dataset.yaml          # Custom dataset paths and class configuration
-├── scripts/
-│   ├── preprocess.py         # Automated dataset preparation & augmentation
-│   ├── train.py              # PyTorch / YOLOv8 model training pipeline
-│   └── tracker_logic.py      # Dual-line vector math & ByteTrack ID state manager
-├── weights/
 │   └── best.pt               # Trained YOLOv8 model weights
 ├── main.py                   # Real-time inference & entry/exit counting orchestrator
 ├── requirements.txt          # Python dependencies
