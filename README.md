@@ -46,7 +46,3 @@ Evaluated on a custom **2,242-image annotated dataset** curated via Roboflow acr
 - **Dataset Curation:** Roboflow
 
 ---
-│   └── best.pt               # Trained YOLOv8 model weights
-├── main.py                   # Real-time inference & entry/exit counting orchestrator
-├── requirements.txt          # Python dependencies
-└── README.md                 # Project documentation
